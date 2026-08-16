@@ -2476,6 +2476,7 @@ https://ann-room.bearblog.dev/feed/
 https://anna-antoshchenkova.tumblr.com/rss
 https://anna-maths.xyz/feed.xml
 https://anna.ps/blog/feed
+https://anna-stephens.com/feed/
 https://annaaurora.eu/atom.xml
 https://annabattistanet-wmnyi.wpcomstaging.com/feed/atom/
 https://annaecook.com/writing?format=rss
@@ -10328,6 +10329,7 @@ https://educationrealist.wordpress.com/feed/
 https://educhatter.wordpress.com/feed/
 https://eduortegadev.github.io/feed.xml
 https://edusinconsistentblog.bearblog.dev/feed/
+https://edvane.world/feed.xml
 https://edvins.io/rss
 https://edward.delaporte.us/atom.xml
 https://edwardbetts.com/blog/atom.xml
@@ -13660,6 +13662,7 @@ https://icodeforlove.tumblr.com/rss
 https://iconicphotos.wordpress.com/feed/
 https://icy.leaflet.pub/atom
 https://icyseas.org/feed/
+https://www.icysedgwick.com/feed/
 https://icyti.me/feed/
 https://idavidov.eu/rss.xml
 https://iddogino.com/posts.atom
